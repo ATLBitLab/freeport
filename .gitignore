@@ -44,3 +44,4 @@ next-env.d.ts
 # local QA artifacts
 /dogfood-output/
 /supabase/.temp/
+.env*.local
