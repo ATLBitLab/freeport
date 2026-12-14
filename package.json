@@ -14,7 +14,6 @@
   },
   "dependencies": {
     "@moneydevkit/nextjs": "^0.17.0",
-    "@moneydevkit/recover": "^0.1.1",
     "@noble/hashes": "^2.2.0",
     "@noble/secp256k1": "^3.1.0",
     "@supabase/supabase-js": "^2.104.1",
